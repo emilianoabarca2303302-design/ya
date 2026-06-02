@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d82f2f;
+    font-family: Arial, sans-serif;
+    background-image: url(Gestion\ de\ archivos\ texto\ hojas\ de\ calculo.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+
+/* HEADER (banner) */
+header {
+    background-color: #a00000;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+}
+
+.logo {
+    width: 80px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+/* NAV (menú) */
+nav {
+    background-color: #f31313;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    background-color: #790000;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+nav ul li a:hover {
+    background-color: #004d40;
+}
+
+/* CONTENIDO */
+main {
+    padding: 20px;
+}
+
+/* SECCIONES */
+section {
+    background-color:rgba(225, 255, 255, 0.85);
+    margin-bottom: 15px;
+    padding: 15px;
+    border-left: 5px solid #009688;
+    border-radius: 10px;
+}
+
+/* TITULOS */
+h1, h2 {
+    margin-bottom: 10px;
+}
+
+/* LINKS */
+a {
+    color: #a00000;
+}
+
+/* FOOTER */
+footer {
+    background-color: #a00000;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 30px;
+}

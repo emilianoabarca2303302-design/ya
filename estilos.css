@@ -1,0 +1,49 @@
+.nav{
+
+    background-color: aquamarine;
+    width: 300px;
+    margin: 200px auto;
+    padding: 15px;
+    border-radius: 10px;
+
+}
+
+nav ul{
+    list-style: none;
+
+}
+
+nav ul li{
+    margin: 10px 0;
+
+}
+/* HEADER (banner) */
+header {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+}
+/*LINKS*/
+nav ul li a{
+    flex-wrap: wrap;
+    display: block;
+    background: rgb(209, 0, 0);
+    color: rgb(236, 232, 232);
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 3px;
+
+}
+
+/*HOVER*/
+nav ul li a:hover{
+    background: rgb(181, 247, 247);
+    color: rgb(177, 106, 14);
+}
+
+.logo{
+    width: 80px;
+    display: block;
+    margin: 0 auto 40px;
+}
